@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 27 Nov 2026 20:21:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:22:32 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-11-29 OpenAIがAppleを反訴、MCPに再び脆弱性修正、vivo X500と2億画素カメラ</title>
+      <description>OpenAI、Appleを反訴、営業秘密の窃取と取引先への圧力を主張／MCP公式サーバーに再び8件の脆弱性修正、v2.6.0へ更新を／Perplexityの業務エージェント「Teammates」、自動化の実行数が3週間で27倍に／vivo X500シリーズがインドで発売、2億画素のZEISS望遠とWatch GT 2も同時発表／Reebokのスマートウォッチ「Kinetic」が北米で発売、電池は5日以上でアプリも動く／Google DeepMind、新しい信頼性テスト「Humanity's First Exam」を公開、繰り返しに弱いAI／ウォッチ銘柄の動き、週末で市場は休場</description>
+      <pubDate>Sun, 29 Nov 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-11-29</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-29-ja.mp3" length="4692889" type="audio/mpeg"/>
+      <itunes:duration>4:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-11-28 SAPにセキュリティ事案、GoogleがエージェントにMCP必須化、Xiaomi 18 Pro発売</title>
       <description>SAP、GitHub周辺の不審な活動を確認、顧客データへのアクセス証拠はなし／米国の新規制でNvidia B300数千基が買い手を探す、中国向け遠隔レンタルの抜け道を封鎖／Google、Workspaceへのエージェント接続は2027年2月からMCP必須に／Xiaomi 18 Proシリーズが11月27日発売、背面ディスプレイと2億画素カメラ／Insta360「Toast」、6色カラー電子ペーパーの手のひらフォトフレーム、43グラム／ウォッチ銘柄の動き、日経平均は1,211円高、キオクシア約9％高・JT約5％高</description>
