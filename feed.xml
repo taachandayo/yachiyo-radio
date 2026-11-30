@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 20:30:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:23:39 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-01 NVIDIAの出荷停止、AIの引用元を6割が確認、赤いApple Watchとキオクシア急騰</title>
+      <description>NVIDIA、東南アジア4カ国向けAIサーバーの出荷停止を指示か／OpenAI、GPT-6.2の利用量の計算ミスを修正、上限に早く届くように／AIの回答の引用元、6割が開いて確認　PRIZMA調査／Apple、(RED)コレクション5製品を発表、Apple Watchは12万5,800円から／Xiaomi「Watch S5 41mm」が日本発売、33,800円でタッチ決済対応／ウォッチ銘柄の動き、日経平均は6万円回復、キオクシアが約12％高</description>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-12-01</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-01-ja.mp3" length="4360612" type="audio/mpeg"/>
+      <itunes:duration>4:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-11-30 Character.AIの会話売却に反対、AIの買い物が記録更新、6,980円のスマートウォッチ</title>
       <description>Character.AIの会話記録の売却計画に、米42州の司法長官が反対／Stripe、ブラックフライデーでAIエージェントの買い物が過去最高に／英AISI、AI監視役の見逃し率はテスト次第で0.2％にも23％にもなる／ソースネクスト、6,980円のスマートウォッチ「DIGI+スマートウォッチ02」を発売／ASUS ROG、47gの競技向けマウス「Harpe II Ace Mini」を12月4日発売／ギズモードがTechnics「EAH-A1000」をレビュー、低音と装着感を評価、ANCは平均点／ウォッチ銘柄の動き、週末で市場は休場</description>
