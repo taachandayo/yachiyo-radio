@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/sleep/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:48:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:16:18 +0000</lastBuildDate>
     <itunes:author>たーちゃんのおやすみらじお</itunes:author>
     <itunes:summary>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/sleep/cover.jpg"/>
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-01 風太23歳、キューブ0.081秒、孔雀3473台</title>
+      <description>千葉市動物公園のレッサーパンダ風太が23歳135日で最年長認定見込み／三菱電機のロボットがキューブを0.081秒で解き世界記録／インドで3,473台のドローンが孔雀を描き世界最大</description>
+      <pubDate>Tue, 01 Dec 2026 20:00:00 +0900</pubDate>
+      <guid isPermaLink="false">oyasumi-radio-2026-12-01</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/sleep/audio/2026-12-01-ja.mp3" length="2554197" type="audio/mpeg"/>
+      <itunes:duration>4:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-11-30 植樹2512人、願いの札7777枚、コマ31分</title>
       <description>ルーマニアで2,512人が同時に木を植え世界記録／上海で願いの札7,777枚の列が世界最長／豊田市で片手のコマ回し31分が世界最長</description>
