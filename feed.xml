@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:23:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:12:42 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-02 Anthropicが次期モデルを延期、韓国の半導体輸出が過去最高、物理キーボードスマホとトライアル上方修正</title>
+      <description>Anthropic、次期フロンティアモデルの事前学習を少なくとも6週間延期／韓国の11月輸出が過去最高、半導体は264.9％増で輸出の過半に／AWS、AIエージェントと共同編集するオフィスアプリ「Quick Docs／Sheets／Slides」を発表／Unihertz「Titan 2 Elite」、物理キーボード付き5Gスマホを国内代理店アスクが取り扱い開始／GRADO「Signature S150」、新しい44mmドライバーの開放型ヘッドホン、12月4日に49,500円で発売／ウォッチ銘柄の動き、日経平均は4日続伸、トライアルが最終利益を3.1倍に上方修正</description>
+      <pubDate>Wed, 02 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-12-02</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-02-ja.mp3" length="3856971" type="audio/mpeg"/>
+      <itunes:duration>4:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-01 NVIDIAの出荷停止、AIの引用元を6割が確認、赤いApple Watchとキオクシア急騰</title>
       <description>NVIDIA、東南アジア4カ国向けAIサーバーの出荷停止を指示か／OpenAI、GPT-6.2の利用量の計算ミスを修正、上限に早く届くように／AIの回答の引用元、6割が開いて確認　PRIZMA調査／Apple、(RED)コレクション5製品を発表、Apple Watchは12万5,800円から／Xiaomi「Watch S5 41mm」が日本発売、33,800円でタッチ決済対応／ウォッチ銘柄の動き、日経平均は6万円回復、キオクシアが約12％高</description>
