@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 20:12:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:33:35 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-03 OpenAIとAWSが企業支援を拡大、Googleは学習拒否の新設定、ほぼ日のお布団バッテリーとトライアル約9％高</title>
+      <description>OpenAIとAWS、提携を拡大し重要企業へ最大2,500万ドルのクレジット支援／Google、検索履歴を残したままAI学習への利用だけを拒否できる新設定／NvidiaとSpaceX、軌道データセンター向けAI計算機「Kyber Galaxy」を発表／ほぼ日「POCKé」、お布団みたいな着せ替えMagSafeバッテリーが9,900円から／HUAWEI WATCH Air、厚さ6.9mm・約27gの薄型スマートウォッチが12月16日に世界発売／ウォッチ銘柄の動き、日経平均は5日続伸、トライアルが約9％高</description>
+      <pubDate>Thu, 03 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-12-03</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-03-ja.mp3" length="4147453" type="audio/mpeg"/>
+      <itunes:duration>4:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-02 Anthropicが次期モデルを延期、韓国の半導体輸出が過去最高、物理キーボードスマホとトライアル上方修正</title>
       <description>Anthropic、次期フロンティアモデルの事前学習を少なくとも6週間延期／韓国の11月輸出が過去最高、半導体は264.9％増で輸出の過半に／AWS、AIエージェントと共同編集するオフィスアプリ「Quick Docs／Sheets／Slides」を発表／Unihertz「Titan 2 Elite」、物理キーボード付き5Gスマホを国内代理店アスクが取り扱い開始／GRADO「Signature S150」、新しい44mmドライバーの開放型ヘッドホン、12月4日に49,500円で発売／ウォッチ銘柄の動き、日経平均は4日続伸、トライアルが最終利益を3.1倍に上方修正</description>
