@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/sleep/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:25:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:16:22 +0000</lastBuildDate>
     <itunes:author>たーちゃんのおやすみらじお</itunes:author>
     <itunes:summary>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/sleep/cover.jpg"/>
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-03 香水瓶3024本、お団子86回、持ち上げ82万キロ</title>
+      <description>ドバイで香水瓶3,024本を並べて作った世界最大の文／インドの11歳が髪のお団子でフラフープを30秒に86回／英国のトレーナーが24時間デッドリフトで合計822,242キログラム</description>
+      <pubDate>Thu, 03 Dec 2026 20:00:00 +0900</pubDate>
+      <guid isPermaLink="false">oyasumi-radio-2026-12-03</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/sleep/audio/2026-12-03-ja.mp3" length="2551989" type="audio/mpeg"/>
+      <itunes:duration>4:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-02 車1003キロ、バンド13919人、スタンプ29188本</title>
       <description>フランスで電気SUVが一回の充電で1,002.98キロメートル走行し世界記録／カラカスで13,919人のマーチングバンドが世界最大／ムンバイでスタンプ動画29,188本のアルバムが世界最大</description>
