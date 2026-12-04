@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 20:23:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:18:03 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-05 富士通がAI処理を10倍速く、Sakana AIが公式アプリ、ニコンZ70とキオクシア自社株買い</title>
+      <description>富士通、AIの推論処理を約10倍に高速化する「Kozuchi PHOTON」を発表／Sakana AI、公式モバイルアプリを公開　Sakana Chatがスマホで利用可能に／ベリサーブ、AI駆動開発の品質・コスト・納期改善を支援する「AIDDカイゼンソリューション」を提供開始／ニコン「Z70」、APS-Cで約4102万画素・初のボディ内手ブレ補正、12月25日発売／bitplayのMagSafeウォレットスタンド、ギズマートで世界最速先行販売　財布とサコッシュの別注も／ウォッチ銘柄の動き、日経平均は7日ぶり反落で6万円割れ、キオクシアは約6％安の後に上限2兆2000億円の自社株買いを発表</description>
+      <pubDate>Sat, 05 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-12-05</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-05-ja.mp3" length="4065533" type="audio/mpeg"/>
+      <itunes:duration>4:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-04 パナソニックが人の動きを3D化、Googleが170億ドルのデータセンター、Wi-Fi 8ルーターとキオクシア約8％高</title>
       <description>パナソニックHD、カメラ1台で人の動きと空間を3Dデータ化する技術を開発／EU、AI法の新しい禁止事項が適用開始　同意のない性的画像の生成などを禁止／Google、ジョージア州に170億ドルのデータセンターを新設　電気代支援も／TP-Link初のWi-Fi 8ルーター「ARCHER 8 ULTRA」、最大19Gbpsで2027年1月28日発売／スーファミが透明な箱だけに　カセットを挿すミニマル互換機「SN Operator」／ウォッチ銘柄の動き、日経平均は6日続伸、キオクシアが約8％高・良品計画が約3％安</description>
