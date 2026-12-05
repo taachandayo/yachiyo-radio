@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/sleep/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:15:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:16:41 +0000</lastBuildDate>
     <itunes:author>たーちゃんのおやすみらじお</itunes:author>
     <itunes:summary>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/sleep/cover.jpg"/>
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-05 風船94万個、散髪11分、階段41秒</title>
+      <description>メキシコで風船945,321個でチョコレート工場を再現し世界記録／アメリカの理容師が5人分のスキンフェードを11分54秒で仕上げ世界記録／インドの9歳が後ろ反りで15段の階段を41.01秒で上り下りし世界記録</description>
+      <pubDate>Sat, 05 Dec 2026 20:00:00 +0900</pubDate>
+      <guid isPermaLink="false">oyasumi-radio-2026-12-05</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/sleep/audio/2026-12-05-ja.mp3" length="2518821" type="audio/mpeg"/>
+      <itunes:duration>4:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-04 カエル10001匹、滑り台68国籍、ゴルフ8キロ</title>
       <description>ユタ州の15歳が折り紙のカエル10,001匹で最大展示の世界記録／クルーズ船の乗員112人・68国籍が滑り台を滑って世界記録／インドの選手がゴルフボールを操りながら8,000メートル進んで世界記録</description>
