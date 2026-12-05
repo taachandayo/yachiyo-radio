@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:18:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:22:53 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-06 Gemini 4 Liveが音声応答3倍速、MiniMax M4とQwen4、COROS新ウォッチとHHKB限定モデル</title>
+      <description>Google、音声応答が3倍速い「Gemini 4 Live」と翻訳モデルを発表／MiniMax、総パラメータ2兆7400億の「MiniMax-M4」を発表　メモリ依存を減らす新方式／Alibaba Qwen、100万トークン対応のオープンモデル「Qwen4-35B-A3B」を公開／COROS、シリーズ初のフラッシュライト搭載GPSウォッチ「VERTIX 4」を発売　129,800円／HHKB Professional Elite、アルミ削り出し・33万円の限定モデルが12月7日に一般販売開始／iFi audio「UP Play」、USB-Cに挿すとiPhoneでもLDACで聴ける小型送信機　12月11日発売／ウォッチ銘柄の動き、日曜日で東京市場は休場</description>
+      <pubDate>Sun, 06 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-12-06</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-06-ja.mp3" length="4236478" type="audio/mpeg"/>
+      <itunes:duration>4:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-05 富士通がAI処理を10倍速く、Sakana AIが公式アプリ、ニコンZ70とキオクシア自社株買い</title>
       <description>富士通、AIの推論処理を約10倍に高速化する「Kozuchi PHOTON」を発表／Sakana AI、公式モバイルアプリを公開　Sakana Chatがスマホで利用可能に／ベリサーブ、AI駆動開発の品質・コスト・納期改善を支援する「AIDDカイゼンソリューション」を提供開始／ニコン「Z70」、APS-Cで約4102万画素・初のボディ内手ブレ補正、12月25日発売／bitplayのMagSafeウォレットスタンド、ギズマートで世界最速先行販売　財布とサコッシュの別注も／ウォッチ銘柄の動き、日経平均は7日ぶり反落で6万円割れ、キオクシアは約6％安の後に上限2兆2000億円の自社株買いを発表</description>
