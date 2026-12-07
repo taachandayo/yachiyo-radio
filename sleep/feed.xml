@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/sleep/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 06:18:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:20:17 +0000</lastBuildDate>
     <itunes:author>たーちゃんのおやすみらじお</itunes:author>
     <itunes:summary>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/sleep/cover.jpg"/>
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-07 お菓子の村1280軒、鉄拳94歳、ホタテ444人</title>
+      <description>オーストラリア・ピンジェリーでジンジャーブレッドの村1,280軒がギネス記録／平均年齢94歳の鉄拳8大会がギネス記録、優勝は91歳／別海町のジャンボホタテを1時間で444人に提供しギネス記録</description>
+      <pubDate>Mon, 07 Dec 2026 20:00:00 +0900</pubDate>
+      <guid isPermaLink="false">oyasumi-radio-2026-12-07</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/sleep/audio/2026-12-07-ja.mp3" length="2749701" type="audio/mpeg"/>
+      <itunes:duration>4:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-06 口で250キロ、ひげ1.6メートル、飛行機マッハ0.95</title>
       <description>チェコの親子が口で250.25キロを支えて競い息子が7.77秒／米カンザスの男性のひげの束が1.603メートルで世界一／ボンバルディアの飛行機がマッハ0.95で就航中の民間機最速</description>
