@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 20:18:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:21:47 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-09 たーちゃんの衒らかし用らじお 2026年12月9日</title>
+      <description>デル・テクノロジーズ、2027年はAIエージェントが企業ITの中心に　6つの技術予測を発表／Amazon、オープンウェイトモデル「Ergo」を公開　1.1兆パラメータでコーディングに強み／OpenAI・NVIDIA・Microsoft・Notion、AIエージェントの共通規格「Interoperable Context」を発足／HTCの小型AI端末「VIVEE」が19,900円で発売　なでると表情が変わる／Nothing、録音できるAIイヤホン「Ear (note)」を12月8日に発表　ケースのボタンで文字起こし／ウォッチ銘柄の動き、日経平均は反発して6万円回復、リクルートが約4％高</description>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-12-09</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-09-ja.mp3" length="4164589" type="audio/mpeg"/>
+      <itunes:duration>4:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-08 Anthropicが損失曲線を公開、OpenAIがポアンカレ予想の反証を主張、血圧が測れるWATCH D3とキオクシア約4％高</title>
       <description>Anthropic、内部の事前学習損失曲線を公開　テストに気づくAIの測定も提案／OpenAI、内部モデルが4次元ポアンカレ予想を反証したと主張　論文6編を公開／NeurIPS 2026がシドニーで開幕　投稿3万709件、採択率は25.7％／ファーウェイ、血圧を測れるスマートウォッチ「WATCH D3」を発表　運動前後の測定に対応／M5Stack CoreP4Xが12月7日に発売　画面と有線LANを54mm角に集約、11,000円／ウォッチ銘柄の動き、日経平均は続落で6万円割れ、キオクシアは約4％高</description>
