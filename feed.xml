@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:21:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:42:19 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-10 たーちゃんの衒らかし用らじお 2026年12月10日</title>
+      <description>富士通、フィジカルAIプラットフォーム「Fujitsu Kozuchi Physical OS」V1.0を開発　ロボットの動作を平均2.4倍高速化／Anthropic、Claudeによる暗号解読研究を禁止　AIが暗号の弱点を見つけた直後の利用ポリシー改定／Google、業務用Geminiエージェントを世界展開　中身にClaudeも選べるマルチモデル構成／物理キーボード搭載スマホ「Titan 2 Elite」が日本発売　タッチセンサー内蔵キーで8万5800円前後／エレコム、USB Type-CとUSB-Aの両対応・約8gの小型USBメモリを12月上旬発売　32GBから256GBまで4容量／ウォッチ銘柄の動き、日経平均は反落して6万円割れ、キオクシアが約6％安　ANYCOLORは決算で上方修正と増配</description>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-12-10</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-10-ja.mp3" length="4343057" type="audio/mpeg"/>
+      <itunes:duration>4:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-09 たーちゃんの衒らかし用らじお 2026年12月9日</title>
       <description>デル・テクノロジーズ、2027年はAIエージェントが企業ITの中心に　6つの技術予測を発表／Amazon、オープンウェイトモデル「Ergo」を公開　1.1兆パラメータでコーディングに強み／OpenAI・NVIDIA・Microsoft・Notion、AIエージェントの共通規格「Interoperable Context」を発足／HTCの小型AI端末「VIVEE」が19,900円で発売　なでると表情が変わる／Nothing、録音できるAIイヤホン「Ear (note)」を12月8日に発表　ケースのボタンで文字起こし／ウォッチ銘柄の動き、日経平均は反発して6万円回復、リクルートが約4％高</description>
