@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/sleep/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:15:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:16:04 +0000</lastBuildDate>
     <itunes:author>たーちゃんのおやすみらじお</itunes:author>
     <itunes:summary>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/sleep/cover.jpg"/>
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-09 水素車1469キロ、サラダバー237メートル、カード159156枚</title>
+      <description>静岡から鹿児島まで水素1回の充填で1,468.95kmを走ったネッソがギネス記録／テキサスで776フィートの最長サラダバーがギネス記録／同じカード「Stone Rain」159,156枚のコレクションがギネス記録</description>
+      <pubDate>Wed, 09 Dec 2026 20:00:00 +0900</pubDate>
+      <guid isPermaLink="false">oyasumi-radio-2026-12-09</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/sleep/audio/2026-12-09-ja.mp3" length="2677653" type="audio/mpeg"/>
+      <itunes:duration>4:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-08 予報296本、シャトル43968個、トラック13518台</title>
       <description>東京・高円寺で気象予報士約80人が1時間に296項目の予報を作成しギネス初記録／中国・安徽省でシャトル43,968個の最大展示がギネス記録／札幌で折り紙トラック13,518台の最大展示がギネス記録</description>
