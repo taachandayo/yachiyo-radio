@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:21:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:22:16 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-12 たーちゃんの衒らかし用らじお 2026年12月12日</title>
+      <description>Google、音声文字起こし特化の「Gemini Transcribe 1」発表　最長8時間・93言語対応、YouTubeの字幕にも導入／Anthropic、常時稼働AIエージェント「Claude Duet」が一般提供に　日本を含む150超の国と地域で有料プラン向け／Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に、まずは米国で／ゲーミングスマホ「REDMAGIC 12 Pro」が国内発表　水冷と空冷の冷却、8,400mAhバッテリーで17万9,800円から、12月25日発売／手のひらサイズのサンプラー「KANTAN Sampler」、ギズマートで12月16日から先行販売　本体33,000円／ウォッチ銘柄の動き、日経平均は約4％安の大幅反落、キオクシアが約8％安・リクルートが約9％安　アストロスケールは決算で赤字拡大</description>
+      <pubDate>Sat, 12 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-12-12</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-12-ja.mp3" length="4218506" type="audio/mpeg"/>
+      <itunes:duration>4:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-11 たーちゃんの衒らかし用らじお 2026年12月11日</title>
       <description>Google、画像モデル「Nano Banana 3」を発表　1枚の画像をレイヤーに分けて編集、透過背景やSVG出力にも対応／Anthropic、事前学習データがAIの望ましくない振る舞いを生むと報告　高リスク文書の除去で頻度が低下／希少疾患の診断を助けるAI「RaDaR」、医師の正解率が21.4ポイント向上　Nature Medicineにランダム化試験／TORRASの顔つき充電器「FlashEye Dot」に新色2色　性格の違う表情と「ToyBox」の3モードを追加、7,999円／富士フイルム「X-T6」の発売日が12月23日に決定　約4020万画素の第6世代センサー搭載、本体は税込35万900円／ウォッチ銘柄の動き、日経平均は反発して一時6万円回復、ANYCOLORが約17％高のストップ高　ホンダは社長交代を発表</description>
