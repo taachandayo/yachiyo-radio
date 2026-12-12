@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 20:22:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:23:20 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-13 たーちゃんの衒らかし用らじお 2026年12月13日</title>
+      <description>OpenAI、GPT-6.3 Astra発表　音声・動画を直接理解、API料金は据え置きの入力8ドル／Anthropic、自動AI研究開発の破滅的リスク評価を「低い」から「不確実」へ引き上げ／Kakao、スマホで動くオムニモーダルモデル「Kanana-2-o-1.3b」をオープン公開　文字・画像・音声を同時に理解／Geminiが使えるAIグラスが米国で発売　ジェントルモンスターとワービー・パーカー、395ドルから、日本は発売日未定／Garmin「fēnix 9シリーズ」をレビュー　全部盛りのスポーツウォッチ、電池はヘビー使用でも15日、日本価格14万8000円から／Meta、個人エージェント評価「PSIVal」を発表　最強モデルでも合格は約28％、数週間から数カ月の用事をシミュレーション／ウォッチ銘柄の動き、日曜日で東京市場は休場</description>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-12-13</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-13-ja.mp3" length="4856729" type="audio/mpeg"/>
+      <itunes:duration>5:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-12 たーちゃんの衒らかし用らじお 2026年12月12日</title>
       <description>Google、音声文字起こし特化の「Gemini Transcribe 1」発表　最長8時間・93言語対応、YouTubeの字幕にも導入／Anthropic、常時稼働AIエージェント「Claude Duet」が一般提供に　日本を含む150超の国と地域で有料プラン向け／Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に、まずは米国で／ゲーミングスマホ「REDMAGIC 12 Pro」が国内発表　水冷と空冷の冷却、8,400mAhバッテリーで17万9,800円から、12月25日発売／手のひらサイズのサンプラー「KANTAN Sampler」、ギズマートで12月16日から先行販売　本体33,000円／ウォッチ銘柄の動き、日経平均は約4％安の大幅反落、キオクシアが約8％安・リクルートが約9％安　アストロスケールは決算で赤字拡大</description>
