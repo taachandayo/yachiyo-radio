@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/sleep/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:17:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:19:02 +0000</lastBuildDate>
     <itunes:author>たーちゃんのおやすみらじお</itunes:author>
     <itunes:summary>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/sleep/cover.jpg"/>
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-12 スノードーム11017個、指人形3451個、ハリネズミ4キロ</title>
+      <description>ドイツでスノードーム11,017個のコレクションが世界最大／アメリカで指人形3,451個のコレクションが世界一／ニュージーランドのハリネズミが一晩で4.07キロ歩いて記録</description>
+      <pubDate>Sat, 12 Dec 2026 20:00:00 +0900</pubDate>
+      <guid isPermaLink="false">oyasumi-radio-2026-12-12</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/sleep/audio/2026-12-12-ja.mp3" length="2672445" type="audio/mpeg"/>
+      <itunes:duration>4:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-11 ロバのしっぽ50センチ、猫966キロ、輪ゴム玉6045キロ</title>
       <description>ジョージアの保護ロバHopeのしっぽ50.73センチがギネス記録／返品箱に入った猫Blueberryが約966キロ先で発見／ヨハネスブルグで輪ゴム玉6,045キロが旧記録を更新</description>
