@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/sleep/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:19:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:19:45 +0000</lastBuildDate>
     <itunes:author>たーちゃんのおやすみらじお</itunes:author>
     <itunes:summary>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/sleep/cover.jpg"/>
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-13 レンガ8882個、卵カップ15485個、靴下1531足</title>
+      <description>オクラホマ州タルサで異なるレンガ8,882個を40年集めたコレクションが世界一／スペインで卵カップ15,485個を50年以上集めたコレクションが世界一／フィラデルフィアで靴下1,531足のコレクションがギネス記録</description>
+      <pubDate>Sun, 13 Dec 2026 20:00:00 +0900</pubDate>
+      <guid isPermaLink="false">oyasumi-radio-2026-12-13</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/sleep/audio/2026-12-13-ja.mp3" length="2534037" type="audio/mpeg"/>
+      <itunes:duration>4:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-12 スノードーム11017個、指人形3451個、ハリネズミ4キロ</title>
       <description>ドイツでスノードーム11,017個のコレクションが世界最大／アメリカで指人形3,451個のコレクションが世界一／ニュージーランドのハリネズミが一晩で4.07キロ歩いて記録</description>
