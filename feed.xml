@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 20:23:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:38:19 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-14 たーちゃんの衒らかし用らじお 2026年12月14日</title>
+      <description>Andon Labsの実験、主要AIモデル3つに起業させても15社すべて赤字／Ai2、オープンな視覚モデル「Molmo 3」を公開　距離推定83％で大型モデルを上回る場面も／Google DeepMind、「AlphaFold Kinome」を公開　1億5,000万件超の予測を研究向けに無料提供／タワレコ、スケルトン×イエローのCDプレイヤー2機種を発表　12月17日発売、1万5,000円と2万9,000円／Fender Audio「MIX」が日本発売　バッテリーも交換できるモジュール式ヘッドホン、5万4,780円／HUAWEI「Pura X Max」がグローバル発表　内側7.7インチの横長折りたたみ、欧州1,849ユーロから／ウォッチ銘柄の動き、週末で東京市場は休場</description>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-12-14</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-14-ja.mp3" length="4449219" type="audio/mpeg"/>
+      <itunes:duration>4:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-13 たーちゃんの衒らかし用らじお 2026年12月13日</title>
       <description>OpenAI、GPT-6.3 Astra発表　音声・動画を直接理解、API料金は据え置きの入力8ドル／Anthropic、自動AI研究開発の破滅的リスク評価を「低い」から「不確実」へ引き上げ／Kakao、スマホで動くオムニモーダルモデル「Kanana-2-o-1.3b」をオープン公開　文字・画像・音声を同時に理解／Geminiが使えるAIグラスが米国で発売　ジェントルモンスターとワービー・パーカー、395ドルから、日本は発売日未定／Garmin「fēnix 9シリーズ」をレビュー　全部盛りのスポーツウォッチ、電池はヘビー使用でも15日、日本価格14万8000円から／Meta、個人エージェント評価「PSIVal」を発表　最強モデルでも合格は約28％、数週間から数カ月の用事をシミュレーション／ウォッチ銘柄の動き、日曜日で東京市場は休場</description>
