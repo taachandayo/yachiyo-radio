@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/sleep/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:19:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:15:04 +0000</lastBuildDate>
     <itunes:author>たーちゃんのおやすみらじお</itunes:author>
     <itunes:summary>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/sleep/cover.jpg"/>
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-14 ゴルフボール19019個、ゲーム100時間、BMX6歳</title>
+      <description>テキサスでゴルフボール19,019個を38段に積んだピラミッドがギネス記録／ナイジェリアで携帯ゲーム100時間4分のマラソン、寄付集めも／愛知県津島市で6歳10日の田村紬さんがBMXフレア最年少記録</description>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0900</pubDate>
+      <guid isPermaLink="false">oyasumi-radio-2026-12-14</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/sleep/audio/2026-12-14-ja.mp3" length="2600061" type="audio/mpeg"/>
+      <itunes:duration>4:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-13 レンガ8882個、卵カップ15485個、靴下1531足</title>
       <description>オクラホマ州タルサで異なるレンガ8,882個を40年集めたコレクションが世界一／スペインで卵カップ15,485個を50年以上集めたコレクションが世界一／フィラデルフィアで靴下1,531足のコレクションがギネス記録</description>
