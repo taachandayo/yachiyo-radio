@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:38:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:23:04 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-15 たーちゃんの衒らかし用らじお 2026年12月15日</title>
+      <description>OpenAI、リーマン予想やabc予想の証明を主張するAI生成の論文原稿12本を公開　完成論文ではなく生の研究データと位置付け／Anthropic、Claudeユーザー49万人にAIでインタビュー　最多要望は「より安全なAI」、日本は人手不足緩和への期待が米国の約2倍／Link-U、特定用途特化の小型AI「Link-U Nano AI」を開発　マンガ画像の容量を解像度維持で約9割削減、2027年実用化目指す／TrustKernel「PlugMate Pro」、挿すだけで独立したAndroid環境が起動する26gのドングル型デバイス　ホスト側にデータを残さない／Acer、8インチ携帯ゲーミングPC「Predator Atlas 8」を国内で12月21日から順次発売　19万9,800円から、予約受付開始／ウォッチ銘柄の動き、日経平均は約2％高と大幅反発　楽天グループ約4％高、東京海上とアストロスケールは約5％安</description>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-12-15</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-15-ja.mp3" length="4358104" type="audio/mpeg"/>
+      <itunes:duration>4:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-14 たーちゃんの衒らかし用らじお 2026年12月14日</title>
       <description>Andon Labsの実験、主要AIモデル3つに起業させても15社すべて赤字／Ai2、オープンな視覚モデル「Molmo 3」を公開　距離推定83％で大型モデルを上回る場面も／Google DeepMind、「AlphaFold Kinome」を公開　1億5,000万件超の予測を研究向けに無料提供／タワレコ、スケルトン×イエローのCDプレイヤー2機種を発表　12月17日発売、1万5,000円と2万9,000円／Fender Audio「MIX」が日本発売　バッテリーも交換できるモジュール式ヘッドホン、5万4,780円／HUAWEI「Pura X Max」がグローバル発表　内側7.7インチの横長折りたたみ、欧州1,849ユーロから／ウォッチ銘柄の動き、週末で東京市場は休場</description>
