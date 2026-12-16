@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/sleep/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:16:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:17:07 +0000</lastBuildDate>
     <itunes:author>たーちゃんのおやすみらじお</itunes:author>
     <itunes:summary>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/sleep/cover.jpg"/>
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-16 バットマン156種類、還暦450度、レゴ4784ピース</title>
+      <description>プライム1スタジオのバットマンスタチュー156種類がギネス記録／60歳の新崎人生さんが還暦記念大会でファイヤーバード・スプラッシュ最高齢記録／レゴのスター・デストロイヤー4,784ピースを5時間1分32.62秒で組み立て</description>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 +0900</pubDate>
+      <guid isPermaLink="false">oyasumi-radio-2026-12-16</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/sleep/audio/2026-12-16-ja.mp3" length="2676117" type="audio/mpeg"/>
+      <itunes:duration>4:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-15 ミカン2921カップ、感謝の塔2164万個、本立て4674個</title>
       <description>愛媛・松山で規格外ミカンのカップ2,921個を約10分で配りギネス記録／Robloxで感謝の言葉を添えたブロック21,649,683個の塔が完成／ソウルで本立て4,674個の最大展示がギネス記録</description>
