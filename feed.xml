@@ -6,7 +6,7 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:14:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 23:29:42 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg"/>
@@ -17,8 +17,8 @@
       <description>Anthropic、Claudeエージェントが見つけた生物学の発見候補数百件を公開　検証に最大1億ドルの助成／Mistral、オープンウェイトの「Mistral 5 Nano」「Mistral 5 Flash」をプレビュー公開　NVIDIAと共同開発／ChatGPTでPayPayクーポンが提案され、その場で獲得できるプラグインが開始／VITURE、サイバーパンクコラボのXRグラス「Luma Cyber Ultra」予約開始　9万9,880円、画面を空間に固定／エレコム、発火リスクを抑えた半固体モバイルバッテリー発売　1万mAhで約2,000回充放電、6,480円／ウォッチ銘柄の動き、日経平均は約1％高で6万円台を回復　任天堂が約5％高、第一三共も約4％高</description>
       <pubDate>Sat, 19 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-19</guid>
-      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-19-ja.mp3" length="4171694" type="audio/mpeg"/>
-      <itunes:duration>4:21</itunes:duration>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-19-ja.mp3" length="4276602" type="audio/mpeg"/>
+      <itunes:duration>4:27</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
