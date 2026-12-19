@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/sleep/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 06:16:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:16:34 +0000</lastBuildDate>
     <itunes:author>たーちゃんのおやすみらじお</itunes:author>
     <itunes:summary>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/sleep/cover.jpg"/>
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-19 猫82.7デシベル、スリンキー53段、人間サッカー254人</title>
+      <description>耳の聞こえない猫ドーナツの82.7デシベルの鳴き声がギネス記録／ばねのおもちゃスリンキーが階段53段を下りて記録更新／254人が人形になった人間テーブルサッカー</description>
+      <pubDate>Sat, 19 Dec 2026 20:00:00 +0900</pubDate>
+      <guid isPermaLink="false">oyasumi-radio-2026-12-19</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/sleep/audio/2026-12-19-ja.mp3" length="2571117" type="audio/mpeg"/>
+      <itunes:duration>4:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-18 木靴112キロ、レゴソーセージ2メートル、金魚12メートル</title>
       <description>木靴の形の乗り物が時速112キロで世界記録／レゴ65,000個で作った長さ2メートルのソーセージ／金魚ブラブが車を運転して1分で12メートル</description>
