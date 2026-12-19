@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:29:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:19:38 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-20 たーちゃんの衒らかし用らじお 2026年12月20日</title>
+      <description>OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理、日本でも有料プランの標準音声に／Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供／Museと“ビデオ通話”できる「ボイスモード」日本で開始　「爽やかな自転車」など21種の声が選べる／CIO、巻き取りケーブル2本内蔵で愛車の位置も探せるカーチャージャー　6,480円／iOS 27.3配信開始　iPhone 11以降に対応、Siri AIの新機能はiPhone 15 Pro以降／Anker、ノートPCの電池劣化を抑える100W充電器「Laptop Charger Pro」を12月25日発売　8,990円／ウォッチ銘柄の動き、日曜日で東京市場は休場</description>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-12-20</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-20-ja.mp3" length="4353088" type="audio/mpeg"/>
+      <itunes:duration>4:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-19 たーちゃんの衒らかし用らじお 2026年12月19日</title>
       <description>Anthropic、Claudeエージェントが見つけた生物学の発見候補数百件を公開　検証に最大1億ドルの助成／Mistral、オープンウェイトの「Mistral 5 Nano」「Mistral 5 Flash」をプレビュー公開　NVIDIAと共同開発／ChatGPTでPayPayクーポンが提案され、その場で獲得できるプラグインが開始／VITURE、サイバーパンクコラボのXRグラス「Luma Cyber Ultra」予約開始　9万9,880円、画面を空間に固定／エレコム、発火リスクを抑えた半固体モバイルバッテリー発売　1万mAhで約2,000回充放電、6,480円／ウォッチ銘柄の動き、日経平均は約1％高で6万円台を回復　任天堂が約5％高、第一三共も約4％高</description>
