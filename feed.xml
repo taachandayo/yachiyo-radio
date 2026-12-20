@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:19:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:20:25 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-21 たーちゃんの衒らかし用らじお 2026年12月21日</title>
+      <description>Anthropic、次期Claude OpusでLLM事前学習の研究支援を制限へ　公開モデルの研究開発能力も抑える／Meta、民生GPU1枚で動く300億パラメータの「Muse Glimmer 1.5」をApache 2.0で公開／OpenAI、未学習のEtched製チップ向け推論ソフトをAIが28時間で作成　性能上限の97％に／Nothingホリデーセール、12月31日まで最大38％オフ　Ear (a)が7,980円、スマホやウォッチも対象／EDIFIER、デュアルドライバーのワイヤレスヘッドホン「WH950NB Pro」発売　最大110時間再生、発売記念2万1,735円／Rimo、約30gのカード型AIボイスレコーダー「Rimo Recorder」販売中　1万6,800円で議事録サービス3か月分付き／ウォッチ銘柄の動き、週末明けで東京市場はこれから開場</description>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-12-21</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-21-ja.mp3" length="4322995" type="audio/mpeg"/>
+      <itunes:duration>4:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-20 たーちゃんの衒らかし用らじお 2026年12月20日</title>
       <description>OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理、日本でも有料プランの標準音声に／Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供／Museと“ビデオ通話”できる「ボイスモード」日本で開始　「爽やかな自転車」など21種の声が選べる／CIO、巻き取りケーブル2本内蔵で愛車の位置も探せるカーチャージャー　6,480円／iOS 27.3配信開始　iPhone 11以降に対応、Siri AIの新機能はiPhone 15 Pro以降／Anker、ノートPCの電池劣化を抑える100W充電器「Laptop Charger Pro」を12月25日発売　8,990円／ウォッチ銘柄の動き、日曜日で東京市場は休場</description>
