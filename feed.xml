@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:20:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:19:34 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-22 たーちゃんの衒らかし用らじお 2026年12月22日</title>
+      <description>OpenAI、企業・研究機関向け新プログラム「Voyager」発表　最初のモデルは招待制の「GPT-Ada」／Third Intelligence、国内フルスクラッチで最高水準うたう「edama-petit-0.1」公開　商用利用も可／GMOペパボのAIゲートウェイ、国内4社のAIモデルに順次対応　同じAPIキーで使い分け／日本エイサー、8インチ携帯ゲーミングPC「Predator Atlas 8」発売　19万9,800円から／PGYTECH、MagSafeで背面に付く自撮りモニター「MagLive」発売　補助ライト付き6,930円／ウォッチ銘柄の動き、日経平均は約2％高で6万1,000円台回復　アストロスケール約9％高、キオクシア約3％安</description>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-12-22</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-22-ja.mp3" length="3980687" type="audio/mpeg"/>
+      <itunes:duration>4:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-21 たーちゃんの衒らかし用らじお 2026年12月21日</title>
       <description>Anthropic、次期Claude OpusでLLM事前学習の研究支援を制限へ　公開モデルの研究開発能力も抑える／Meta、民生GPU1枚で動く300億パラメータの「Muse Glimmer 1.5」をApache 2.0で公開／OpenAI、未学習のEtched製チップ向け推論ソフトをAIが28時間で作成　性能上限の97％に／Nothingホリデーセール、12月31日まで最大38％オフ　Ear (a)が7,980円、スマホやウォッチも対象／EDIFIER、デュアルドライバーのワイヤレスヘッドホン「WH950NB Pro」発売　最大110時間再生、発売記念2万1,735円／Rimo、約30gのカード型AIボイスレコーダー「Rimo Recorder」販売中　1万6,800円で議事録サービス3か月分付き／ウォッチ銘柄の動き、週末明けで東京市場はこれから開場</description>
