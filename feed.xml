@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:19:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:20:27 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-23 たーちゃんの衒らかし用らじお 2026年12月23日</title>
+      <description>Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開　価格は据え置き、年末年始は利用枠が2倍に／Meta、「Muse Network」発表　パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行／ソフトバンクと大和ハウス工業、建設業特化のフィジカルAIで協業　国産ヒューマノイドで施工自動化を検証／LG、16型で990gの「gram Pro AI 2027」発表　有機EL搭載、韓国で1月5日発売／携帯ゲーム機「KONKR POCKET ADVANCE」に新色アイスブルーとアイスピンク、12月22日発売　2万5,800円／ウォッチ銘柄の動き、日経平均は約1％安で6万1,013円　アストロスケール約12％高、ホンダとトヨタも上昇</description>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-12-23</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-23-ja.mp3" length="4177128" type="audio/mpeg"/>
+      <itunes:duration>4:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-22 たーちゃんの衒らかし用らじお 2026年12月22日</title>
       <description>OpenAI、企業・研究機関向け新プログラム「Voyager」発表　最初のモデルは招待制の「GPT-Ada」／Third Intelligence、国内フルスクラッチで最高水準うたう「edama-petit-0.1」公開　商用利用も可／GMOペパボのAIゲートウェイ、国内4社のAIモデルに順次対応　同じAPIキーで使い分け／日本エイサー、8インチ携帯ゲーミングPC「Predator Atlas 8」発売　19万9,800円から／PGYTECH、MagSafeで背面に付く自撮りモニター「MagLive」発売　補助ライト付き6,930円／ウォッチ銘柄の動き、日経平均は約2％高で6万1,000円台回復　アストロスケール約9％高、キオクシア約3％安</description>
