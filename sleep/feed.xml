@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/sleep/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:19:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:20:11 +0000</lastBuildDate>
     <itunes:author>たーちゃんのおやすみらじお</itunes:author>
     <itunes:summary>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/sleep/cover.jpg"/>
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-22 チャパティ204キロ、オーナメント431個、おもちゃ回路800メートル</title>
+      <description>ケニアで204キロのチャパティが世界最大としてギネス認定／名古屋・松坂屋でクリスマスオーナメント431個の交換がギネス記録／ボストンで部品15,204個・長さ800.916メートルの玩具回路が世界最長</description>
+      <pubDate>Tue, 22 Dec 2026 20:00:00 +0900</pubDate>
+      <guid isPermaLink="false">oyasumi-radio-2026-12-22</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/sleep/audio/2026-12-22-ja.mp3" length="2889789" type="audio/mpeg"/>
+      <itunes:duration>4:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-21 瓶入り船2センチ、ドゥーム4884点、魚130歳</title>
       <description>長さ2cmで世界最小の瓶入り船／ドクター・ドゥームのグッズ4,884点コレクション／約130年生きるブルーサッカー</description>
