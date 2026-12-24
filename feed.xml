@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:18:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:18:46 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-25 たーちゃんの衒らかし用らじお 2026年12月25日</title>
+      <description>OpenAIアルトマンCEO、AIの「賢さ」に上限を設ける米連邦機関の新設を提案／Cloudflare、AI攻撃への対応依頼が12月だけで3000％増　弱い非本番環境が標的に／日経225でAIエージェント本番運用はわずか18社　生成AIは149社、調査で判明／メモリ8MBのケータイにAIを載せるOS「ZNN μOS」　極小AIを用途ごとに起こす仕組み／Nextorage「N/U」からモバイルモニターなど5製品　半固体電池のモバイルバッテリーも／ウォッチ銘柄の動き、日経平均は約1％高で6万615円　ホンダ約3％安、キオクシアも軟化</description>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-12-25</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-25-ja.mp3" length="4014542" type="audio/mpeg"/>
+      <itunes:duration>4:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-24 たーちゃんの衒らかし用らじお 2026年12月24日</title>
       <description>個人向けAI「Muse」、日本でfreeeなど7社と新たに連携　ビジネス利用も開拓へ／米Marsh、AI前提に開発を作り直しシステム稼働1年前倒し・費用約6割減　チームも半分に／JetBrains、既存IDE群の後継「JetBrains Focus」発表　基本無料、早期アクセスは2027年1月予定／60言語対応の「iFLYTEK AI翻訳イヤホン」が一般発売　6万4,800円、通話やオンライン会議も翻訳／HHKB 30周年記念の「木製キートップセット」受注開始　銘木3種、価格は4万9,500円から／ウォッチ銘柄の動き、日経平均は約1％安で6万197円　カバーが情報漏えいの可能性を発表</description>
