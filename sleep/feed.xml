@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/sleep/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:19:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:17:01 +0000</lastBuildDate>
     <itunes:author>たーちゃんのおやすみらじお</itunes:author>
     <itunes:summary>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/sleep/cover.jpg"/>
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-26 絵本816キロ、映画1207本、漫談5895メートル</title>
+      <description>ロサンゼルス中央図書館に重さ816.5キロ、ページめくりに10人必要な世界最大の飛び出す絵本／ペンシルベニア州の男性が1年で映画館で1,207本を観賞しギネス記録／矯正歯科医がキリマンジャロ山頂・標高5,895メートルで30分漫談しギネス記録</description>
+      <pubDate>Sat, 26 Dec 2026 20:00:00 +0900</pubDate>
+      <guid isPermaLink="false">oyasumi-radio-2026-12-26</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/sleep/audio/2026-12-26-ja.mp3" length="2693531" type="audio/mpeg"/>
+      <itunes:duration>4:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-25 キャップ100万個、コーヒー豆543210粒、クリック811回</title>
       <description>レバノンでプラスチック製キャップ100万個・高さ25メートルのクリスマスツリーがギネス記録／インドでコーヒー豆543,210粒を並べて「KORAPUT COFFEE」、最大のコーヒー豆の文／アメリカで1分間に811回のマウスクリックがギネス記録</description>
