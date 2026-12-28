@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml" />
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:19:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:26:38 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg" />
     <itunes:category text="Technology" />
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-29 2026年12月29日の放送</title>
+      <description>Google、「Gemini」の暗号解読への利用を制限　最新モデルCarbonとNeonに専用の安全対策／国立情報学研究所、聞きながら話せる日本語音声対話モデル「LLM-jp-Live」を商用利用可能な条件で公開／「Claude 3D Builds」β版公開　自然言語で3D設計から動作検証まで／モジュラー式の左手デバイス「modue」、4種のモジュールを磁石で合体／DJI、8.5cmの二重段差を越えるロボット掃除機「ROMO P2」を発売　24万9,800円から／ウォッチ銘柄の動き、日経平均は約0.5％安で5万9,947円　6万円割れ、半導体関連が重し</description>
+      <pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-12-29</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-29-ja.mp3" length="4188413" type="audio/mpeg"/>
+      <itunes:duration>4:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-28 2026年12月28日の放送</title>
       <description>デジタル庁「ガバメントAI 源内」、エージェント利用が対話型を初めて上回る　平日1日約4.7万回／Ant Group、560Bマルチモーダルモデル「Ling-3.3-flash」をMITライセンスで公開／履歴書100通に1通「AIだけが読める文字」　約20万件調査、ITmediaが反響記事を再掲／カメラとAI搭載イヤホン「JS-12PRO」、ボタン操作で写真・動画・録音　165言語翻訳／「Xiaomi Smart Band 11」は7,980円、15.6gで厚さ9.99mm　バッテリー最大21日／HUAWEI FreeClip 2に三原色「カラープレイ」、2027年1月8日発売　2万7,280円／ウォッチ銘柄の動き、週末明けで新しい取引はこれから　特筆すべき動きはなし</description>
