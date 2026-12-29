@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/sleep/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:16:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:16:11 +0000</lastBuildDate>
     <itunes:author>たーちゃんのおやすみらじお</itunes:author>
     <itunes:summary>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/sleep/cover.jpg"/>
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-29 ロバの耳43.5センチ、折り紙財布3071個、サイン本2652冊</title>
+      <description>アメリカのロバ、ハンクの43.5センチの耳が生きているロバで最長としてギネス認定／西武信用金庫が運動会の日に折り紙の財布3,071個を展示しギネス認定／ポーランドの女性がサイン入りの本2,652冊を集めてギネス認定</description>
+      <pubDate>Tue, 29 Dec 2026 20:00:00 +0900</pubDate>
+      <guid isPermaLink="false">oyasumi-radio-2026-12-29</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/sleep/audio/2026-12-29-ja.mp3" length="2600685" type="audio/mpeg"/>
+      <itunes:duration>4:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-28 Tシャツ125枚、懸垂12345回、マナティー71歳</title>
       <description>アメリカの男性がTシャツ125枚を着てマラソンを完走しギネス記録／メキシコの男性が24時間に懸垂12,345回でギネス記録／フロリダのマナティー、ロメオが少なくとも71歳で史上最高齢としてギネス認定</description>
