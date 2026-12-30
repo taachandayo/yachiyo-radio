@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml" />
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:26:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:19:06 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg" />
     <itunes:category text="Technology" />
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-31 2026年12月31日の放送</title>
+      <description>Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出／Alibaba「Qwen-Image-3.5」発表　100回以上の連続編集でも崩れにくく、参照画像は最大10枚まで融合／DMMが115モデルのコストと情報を一元管理　「DMM AI Router」にガードレール機能を追加／アプリも、アカウント登録も不要。URLを開いてヒューマノイド「N」をつつき放題／高校生が作った自作スマートウォッチ「WristMate_Orbit」　誰でもAIで機能を拡張できる／ウォッチ銘柄の動き、日経平均は約0.5％高で6万1060円　大納会で年末終値の過去最高、キオクシア約4％高</description>
+      <pubDate>Thu, 31 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2026-12-31</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-31-ja.mp3" length="4036693" type="audio/mpeg"/>
+      <itunes:duration>4:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-30 2026年12月30日の放送</title>
       <description>「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明／「Tenstorrent製チップを世界で最も多く保有」　創業2年半の日本企業ai&amp;がAI半導体を大量確保／中堅・中小のAIエージェント活用、課題は「利用者が限られること」　1300社調査で判明／MOFTの新作「薄い円盤」、スマホの手持ちもスタンドもコレ1枚　5,480円／折りたたみAndroidゲーム機「Retroid Pocket Flip 3」予約開始　6型120Hz有機ELで289ドルから／ウォッチ銘柄の動き、日経平均は約1.4％高で6万756円　3日ぶり反発し6万円台を回復</description>
