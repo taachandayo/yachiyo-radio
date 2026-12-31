@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/sleep/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:17:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:18:31 +0000</lastBuildDate>
     <itunes:author>たーちゃんのおやすみらじお</itunes:author>
     <itunes:summary>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/sleep/cover.jpg"/>
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2026-12-31 スマホ29820.58メートル、キャンディー1146人、ピンクダイヤ75.25カラット</title>
+      <description>ケースなしのスマホが29,820.58メートルから落下してイングランド東部の平野で無傷で回収されギネス認定／キングの従業員1,146人がキャンディークラッシュを同時に遊びモバイルゲーム同時プレイ最多人数でギネス記録／アブダビで作られた75.25カラットのピンクダイヤモンドが鮮やかなピンクとして世界最大でギネス認定</description>
+      <pubDate>Thu, 31 Dec 2026 20:00:00 +0900</pubDate>
+      <guid isPermaLink="false">oyasumi-radio-2026-12-31</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/sleep/audio/2026-12-31-ja.mp3" length="2848845" type="audio/mpeg"/>
+      <itunes:duration>4:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-30 動物カフェ11軒、イチゴ613グラム、消防士147.32センチ</title>
       <description>カナダのきょうだいがバンクーバーとトロントで24時間に動物カフェ11軒を訪れてギネス認定／イギリスの女性が1分でイチゴ613グラムを食べてギネス記録／フロリダの女性消防士が身長147.32センチで最も背の低い女性消防士としてギネス認定</description>
