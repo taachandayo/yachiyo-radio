@@ -12,6 +12,15 @@
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg" />
     <itunes:category text="Technology" />
     <itunes:explicit>false</itunes:explicit>
+<item>
+      <title>2027-01-01 2027年1月1日の放送</title>
+      <description>Alibaba、音声モデル「Qwen-Audio-4」発表　聞きながら話すLive、138言語の合成、153言語の認識／米カリフォルニア州とコロラド州のAIルール、2027年1月1日から適用　自動判断の通知・拒否・人の再検討／Oracle、OpenAIの独自チップ購入でBroadcomから最大157億ドル借入と報道　チップを所有し貸し戻す形も／Nothing「Phone (4c)」発表　シースルーでも光らなくても、1月8日にインドで発売／Samsung「Galaxy Buds」米国で補聴器機能を開始　5分の聴力テストと騒音からの保護も／Xiaomi、AIノイズ低減のワイヤレスマイク発表　最大400m、ケース込み36時間、169元から／ウォッチ銘柄の動き、元日で東京市場は休場　次の取引は1月4日の大発会</description>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2027-01-01</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2027-01-01-ja.mp3" length="3992808" type="audio/mpeg"/>
+      <itunes:duration>4:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-31 2026年12月31日の放送</title>
       <description>Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出／Alibaba「Qwen-Image-3.5」発表　100回以上の連続編集でも崩れにくく、参照画像は最大10枚まで融合／DMMが115モデルのコストと情報を一元管理　「DMM AI Router」にガードレール機能を追加／アプリも、アカウント登録も不要。URLを開いてヒューマノイド「N」をつつき放題／高校生が作った自作スマートウォッチ「WristMate_Orbit」　誰でもAIで機能を拡張できる／ウォッチ銘柄の動き、日経平均は約0.5％高で6万1060円　大納会で年末終値の過去最高、キオクシア約4％高</description>
