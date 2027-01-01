@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/sleep/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:18:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:16:59 +0000</lastBuildDate>
     <itunes:author>たーちゃんのおやすみらじお</itunes:author>
     <itunes:summary>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/sleep/cover.jpg"/>
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2027-01-01 花火1500キロ、卒業ガウン5360人、ひげにヤドリギ3.16キロ</title>
+      <description>ラスアルハイマが2027年の年明けに重さ1,500キロの打ち上げ花火の玉でギネス認定、直径600メートルを超える光の球に／インド・コジコードで卒業ガウンを着た5,360人が集まりギネス認定／アメリカのジョエル・ストラッサーさんが長いひげにヤドリギ3.16キロを入れてギネス認定</description>
+      <pubDate>Fri, 01 Jan 2027 20:00:00 +0900</pubDate>
+      <guid isPermaLink="false">oyasumi-radio-2027-01-01</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/sleep/audio/2027-01-01-ja.mp3" length="2696685" type="audio/mpeg"/>
+      <itunes:duration>4:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-31 スマホ29820.58メートル、キャンディー1146人、ピンクダイヤ75.25カラット</title>
       <description>ケースなしのスマホが29,820.58メートルから落下してイングランド東部の平野で無傷で回収されギネス認定／キングの従業員1,146人がキャンディークラッシュを同時に遊びモバイルゲーム同時プレイ最多人数でギネス記録／アブダビで作られた75.25カラットのピンクダイヤモンドが鮮やかなピンクとして世界最大でギネス認定</description>
