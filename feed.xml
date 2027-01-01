@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml" />
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:19:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:18:03 +0000</lastBuildDate>
     <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
     <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg" />
     <itunes:category text="Technology" />
     <itunes:explicit>false</itunes:explicit>
+<item>
+      <title>2027-01-02 2027年1月2日の放送</title>
+      <description>SpaceXSI「Grok 5」ベータ開始　総合指数60で上位3モデル入り、企業向け限定でAPI半額／River AI「River-1-Base」公開　2.66兆パラメータのオープンウェイト、4人で約60日開発／Anthropic、2027年はセキュリティ最優先とCEO表明　今週の攻撃は防いだが「運の要素もある」／エレコム「NESTOUT BATTERY シリーズB」　ロールバー付きアウトドア用大容量モバイルバッテリー3モデル／防災用モバイルWi-Fi「AN-S117+」　月額不要で5年間備蓄、緊急時に100GB/30日、2万4,800円／ボートを後付けで自動操縦するハンドル「MobilePilot」　航路は地図をなぞるだけ、交換約15分／ウォッチ銘柄の動き、週末で東京市場は休場　次の取引は1月4日の大発会</description>
+      <pubDate>Sat, 02 Jan 2027 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2027-01-02</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2027-01-02-ja.mp3" length="3997823" type="audio/mpeg"/>
+      <itunes:duration>4:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 <item>
       <title>2027-01-01 2027年1月1日の放送</title>
       <description>Alibaba、音声モデル「Qwen-Audio-4」発表　聞きながら話すLive、138言語の合成、153言語の認識／米カリフォルニア州とコロラド州のAIルール、2027年1月1日から適用　自動判断の通知・拒否・人の再検討／Oracle、OpenAIの独自チップ購入でBroadcomから最大157億ドル借入と報道　チップを所有し貸し戻す形も／Nothing「Phone (4c)」発表　シースルーでも光らなくても、1月8日にインドで発売／Samsung「Galaxy Buds」米国で補聴器機能を開始　5分の聴力テストと騒音からの保護も／Xiaomi、AIノイズ低減のワイヤレスマイク発表　最大400m、ケース込み36時間、169元から／ウォッチ銘柄の動き、元日で東京市場は休場　次の取引は1月4日の大発会</description>
