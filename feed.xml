@@ -1,61 +1,70 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+<rss xmlns:ns0="http://www.w3.org/2005/Atom" xmlns:ns1="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <title>たーちゃんの衒らかし用らじお</title>
     <link>https://taachandayo.github.io/yachiyo-radio/</link>
-    <atom:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml" />
+    <ns0:link href="https://taachandayo.github.io/yachiyo-radio/feed.xml" rel="self" type="application/rss+xml" />
     <description>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 20:18:03 +0000</lastBuildDate>
-    <itunes:author>たーちゃんの衒らかし用らじお</itunes:author>
-    <itunes:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</itunes:summary>
-    <itunes:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg" />
-    <itunes:category text="Technology" />
-    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Sat, 02 Jan 2027 20:20:16 +0000</lastBuildDate>
+    <ns1:author>たーちゃんの衒らかし用らじお</ns1:author>
+    <ns1:summary>タアチャンノテラカシヨウラジオ。AIとテクノロジーの気になるニュースを、毎朝コンパクトにお届けするテスト放送局です。</ns1:summary>
+    <ns1:image href="https://taachandayo.github.io/yachiyo-radio/cover.jpg" />
+    <ns1:category text="Technology" />
+    <ns1:explicit>false</ns1:explicit>
 <item>
+      <title>2027-01-03 2027年1月3日の放送</title>
+      <description>OpenAI、数学原稿55本・計2万5千ページ余りを公開　大リーマン予想の主張、MITの機械検査は一部が合格／シャオミ「Xiaomi-Robotics-2」発表　工場で2台が20時間、通い箱3294個を折りたたむ／中国、81カ条の人工知能法草案を全文公開　意見募集は1月29日まで、緊急時の停止権限も／小型Androidゲーム機「AYANEO POCKET MICRO 2 国内正規版」　1月6日発売、6万9800円／LG、116型テレビ「MRGB99」に4色目のシアンを追加　CES週に展示、色域は最大130%と主張／セイコー、ターコイズ文字盤の「5 Sports」2サイズを1月9日発売　5万6100円と5万1700円／ウォッチ銘柄の動き、三が日で東京市場は休場　次の取引は1月4日の大発会</description>
+      <pubDate>Sun, 03 Jan 2027 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">yachiyo-radio-2027-01-03</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2027-01-03-ja.mp3" length="4448383" type="audio/mpeg" />
+      <ns1:duration>4:38</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
+    </item>
+    <item>
       <title>2027-01-02 2027年1月2日の放送</title>
       <description>SpaceXSI「Grok 5」ベータ開始　総合指数60で上位3モデル入り、企業向け限定でAPI半額／River AI「River-1-Base」公開　2.66兆パラメータのオープンウェイト、4人で約60日開発／Anthropic、2027年はセキュリティ最優先とCEO表明　今週の攻撃は防いだが「運の要素もある」／エレコム「NESTOUT BATTERY シリーズB」　ロールバー付きアウトドア用大容量モバイルバッテリー3モデル／防災用モバイルWi-Fi「AN-S117+」　月額不要で5年間備蓄、緊急時に100GB/30日、2万4,800円／ボートを後付けで自動操縦するハンドル「MobilePilot」　航路は地図をなぞるだけ、交換約15分／ウォッチ銘柄の動き、週末で東京市場は休場　次の取引は1月4日の大発会</description>
       <pubDate>Sat, 02 Jan 2027 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2027-01-02</guid>
-      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2027-01-02-ja.mp3" length="3997823" type="audio/mpeg"/>
-      <itunes:duration>4:10</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2027-01-02-ja.mp3" length="3997823" type="audio/mpeg" />
+      <ns1:duration>4:10</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
 <item>
       <title>2027-01-01 2027年1月1日の放送</title>
       <description>Alibaba、音声モデル「Qwen-Audio-4」発表　聞きながら話すLive、138言語の合成、153言語の認識／米カリフォルニア州とコロラド州のAIルール、2027年1月1日から適用　自動判断の通知・拒否・人の再検討／Oracle、OpenAIの独自チップ購入でBroadcomから最大157億ドル借入と報道　チップを所有し貸し戻す形も／Nothing「Phone (4c)」発表　シースルーでも光らなくても、1月8日にインドで発売／Samsung「Galaxy Buds」米国で補聴器機能を開始　5分の聴力テストと騒音からの保護も／Xiaomi、AIノイズ低減のワイヤレスマイク発表　最大400m、ケース込み36時間、169元から／ウォッチ銘柄の動き、元日で東京市場は休場　次の取引は1月4日の大発会</description>
       <pubDate>Fri, 01 Jan 2027 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2027-01-01</guid>
-      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2027-01-01-ja.mp3" length="3992808" type="audio/mpeg"/>
-      <itunes:duration>4:09</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2027-01-01-ja.mp3" length="3992808" type="audio/mpeg" />
+      <ns1:duration>4:09</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-31 2026年12月31日の放送</title>
       <description>Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出／Alibaba「Qwen-Image-3.5」発表　100回以上の連続編集でも崩れにくく、参照画像は最大10枚まで融合／DMMが115モデルのコストと情報を一元管理　「DMM AI Router」にガードレール機能を追加／アプリも、アカウント登録も不要。URLを開いてヒューマノイド「N」をつつき放題／高校生が作った自作スマートウォッチ「WristMate_Orbit」　誰でもAIで機能を拡張できる／ウォッチ銘柄の動き、日経平均は約0.5％高で6万1060円　大納会で年末終値の過去最高、キオクシア約4％高</description>
       <pubDate>Thu, 31 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-31</guid>
-      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-31-ja.mp3" length="4036693" type="audio/mpeg"/>
-      <itunes:duration>4:12</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-31-ja.mp3" length="4036693" type="audio/mpeg" />
+      <ns1:duration>4:12</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-30 2026年12月30日の放送</title>
       <description>「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明／「Tenstorrent製チップを世界で最も多く保有」　創業2年半の日本企業ai&amp;がAI半導体を大量確保／中堅・中小のAIエージェント活用、課題は「利用者が限られること」　1300社調査で判明／MOFTの新作「薄い円盤」、スマホの手持ちもスタンドもコレ1枚　5,480円／折りたたみAndroidゲーム機「Retroid Pocket Flip 3」予約開始　6型120Hz有機ELで289ドルから／ウォッチ銘柄の動き、日経平均は約1.4％高で6万756円　3日ぶり反発し6万円台を回復</description>
       <pubDate>Wed, 30 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-30</guid>
-      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-30-ja.mp3" length="4315054" type="audio/mpeg"/>
-      <itunes:duration>4:30</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-30-ja.mp3" length="4315054" type="audio/mpeg" />
+      <ns1:duration>4:30</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
 <item>
       <title>2026-12-29 2026年12月29日の放送</title>
       <description>Google、「Gemini」の暗号解読への利用を制限　最新モデルCarbonとNeonに専用の安全対策／国立情報学研究所、聞きながら話せる日本語音声対話モデル「LLM-jp-Live」を商用利用可能な条件で公開／「Claude 3D Builds」β版公開　自然言語で3D設計から動作検証まで／モジュラー式の左手デバイス「modue」、4種のモジュールを磁石で合体／DJI、8.5cmの二重段差を越えるロボット掃除機「ROMO P2」を発売　24万9,800円から／ウォッチ銘柄の動き、日経平均は約0.5％安で5万9,947円　6万円割れ、半導体関連が重し</description>
       <pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-29</guid>
-      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-29-ja.mp3" length="4188413" type="audio/mpeg"/>
-      <itunes:duration>4:22</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-29-ja.mp3" length="4188413" type="audio/mpeg" />
+      <ns1:duration>4:22</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-28 2026年12月28日の放送</title>
@@ -63,8 +72,8 @@
       <pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-28</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-28-ja.mp3" length="4118195" type="audio/mpeg" />
-      <itunes:duration>4:17</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:17</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-27 2026年12月27日の放送</title>
@@ -72,8 +81,8 @@
       <pubDate>Sun, 27 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-27</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-27-ja.mp3" length="4225611" type="audio/mpeg" />
-      <itunes:duration>4:24</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:24</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
 <item>
       <title>2026-12-26 たーちゃんの衒らかし用らじお 2026年12月26日</title>
@@ -81,8 +90,8 @@
       <pubDate>Sat, 26 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-26</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-26-ja.mp3" length="4092700" type="audio/mpeg" />
-      <itunes:duration>4:16</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:16</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-25 たーちゃんの衒らかし用らじお 2026年12月25日</title>
@@ -90,8 +99,8 @@
       <pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-25</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-25-ja.mp3" length="4014542" type="audio/mpeg" />
-      <itunes:duration>4:11</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:11</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-24 たーちゃんの衒らかし用らじお 2026年12月24日</title>
@@ -99,8 +108,8 @@
       <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-24</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-24-ja.mp3" length="4167515" type="audio/mpeg" />
-      <itunes:duration>4:20</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:20</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-23 たーちゃんの衒らかし用らじお 2026年12月23日</title>
@@ -108,8 +117,8 @@
       <pubDate>Wed, 23 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-23</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-23-ja.mp3" length="4177128" type="audio/mpeg" />
-      <itunes:duration>4:21</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:21</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
   <item>
       <title>2026-12-22 たーちゃんの衒らかし用らじお 2026年12月22日</title>
@@ -117,8 +126,8 @@
       <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-22</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-22-ja.mp3" length="3980687" type="audio/mpeg" />
-      <itunes:duration>4:09</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:09</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-21 たーちゃんの衒らかし用らじお 2026年12月21日</title>
@@ -126,8 +135,8 @@
       <pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-21</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-21-ja.mp3" length="4322995" type="audio/mpeg" />
-      <itunes:duration>4:30</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:30</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-20 たーちゃんの衒らかし用らじお 2026年12月20日</title>
@@ -135,8 +144,8 @@
       <pubDate>Sun, 20 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-20</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-20-ja.mp3" length="4353088" type="audio/mpeg" />
-      <itunes:duration>4:32</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:32</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-19 たーちゃんの衒らかし用らじお 2026年12月19日</title>
@@ -144,8 +153,8 @@
       <pubDate>Sat, 19 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-19</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-19-ja.mp3" length="4276602" type="audio/mpeg" />
-      <itunes:duration>4:27</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:27</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-18 たーちゃんの衒らかし用らじお 2026年12月18日</title>
@@ -153,8 +162,8 @@
       <pubDate>Fri, 18 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-18</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-18-ja.mp3" length="3961043" type="audio/mpeg" />
-      <itunes:duration>4:08</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:08</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-17 たーちゃんの衒らかし用らじお 2026年12月17日</title>
@@ -162,8 +171,8 @@
       <pubDate>Thu, 17 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-17</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-17-ja.mp3" length="3993226" type="audio/mpeg" />
-      <itunes:duration>4:10</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:10</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-16 たーちゃんの衒らかし用らじお 2026年12月16日</title>
@@ -171,8 +180,8 @@
       <pubDate>Wed, 16 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-16</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-16-ja.mp3" length="3933875" type="audio/mpeg" />
-      <itunes:duration>4:06</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:06</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-15 たーちゃんの衒らかし用らじお 2026年12月15日</title>
@@ -180,8 +189,8 @@
       <pubDate>Tue, 15 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-15</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-15-ja.mp3" length="4358104" type="audio/mpeg" />
-      <itunes:duration>4:32</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:32</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-14 たーちゃんの衒らかし用らじお 2026年12月14日</title>
@@ -189,8 +198,8 @@
       <pubDate>Mon, 14 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-14</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-14-ja.mp3" length="4449219" type="audio/mpeg" />
-      <itunes:duration>4:38</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:38</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-13 たーちゃんの衒らかし用らじお 2026年12月13日</title>
@@ -198,8 +207,8 @@
       <pubDate>Sun, 13 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-13</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-13-ja.mp3" length="4856729" type="audio/mpeg" />
-      <itunes:duration>5:03</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>5:03</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-12 たーちゃんの衒らかし用らじお 2026年12月12日</title>
@@ -207,8 +216,8 @@
       <pubDate>Sat, 12 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-12</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-12-ja.mp3" length="4218506" type="audio/mpeg" />
-      <itunes:duration>4:24</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:24</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-11 たーちゃんの衒らかし用らじお 2026年12月11日</title>
@@ -216,8 +225,8 @@
       <pubDate>Fri, 11 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-11</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-11-ja.mp3" length="4476804" type="audio/mpeg" />
-      <itunes:duration>4:40</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:40</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-10 たーちゃんの衒らかし用らじお 2026年12月10日</title>
@@ -225,8 +234,8 @@
       <pubDate>Thu, 10 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-10</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-10-ja.mp3" length="4343057" type="audio/mpeg" />
-      <itunes:duration>4:31</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:31</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-09 たーちゃんの衒らかし用らじお 2026年12月9日</title>
@@ -234,8 +243,8 @@
       <pubDate>Wed, 09 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-09</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-09-ja.mp3" length="4164589" type="audio/mpeg" />
-      <itunes:duration>4:20</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:20</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-08 Anthropicが損失曲線を公開、OpenAIがポアンカレ予想の反証を主張、血圧が測れるWATCH D3とキオクシア約4％高</title>
@@ -243,8 +252,8 @@
       <pubDate>Tue, 08 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-08</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-08-ja.mp3" length="4309621" type="audio/mpeg" />
-      <itunes:duration>4:29</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:29</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-07 MI6長官がAIの自己改善を警告、暗号の弱点とPQC前倒し、YouTubeがAI楽曲の収益分配を見直し</title>
@@ -252,8 +261,8 @@
       <pubDate>Mon, 07 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-07</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-07-ja.mp3" length="4297082" type="audio/mpeg" />
-      <itunes:duration>4:28</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:28</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-06 Gemini 4 Liveが音声応答3倍速、MiniMax M4とQwen4、COROS新ウォッチとHHKB限定モデル</title>
@@ -261,8 +270,8 @@
       <pubDate>Sun, 06 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-06</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-06-ja.mp3" length="4236478" type="audio/mpeg" />
-      <itunes:duration>4:25</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:25</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-05 富士通がAI処理を10倍速く、Sakana AIが公式アプリ、ニコンZ70とキオクシア自社株買い</title>
@@ -270,8 +279,8 @@
       <pubDate>Sat, 05 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-05</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-05-ja.mp3" length="4065533" type="audio/mpeg" />
-      <itunes:duration>4:14</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:14</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-04 パナソニックが人の動きを3D化、Googleが170億ドルのデータセンター、Wi-Fi 8ルーターとキオクシア約8％高</title>
@@ -279,8 +288,8 @@
       <pubDate>Fri, 04 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-04</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-04-ja.mp3" length="4036275" type="audio/mpeg" />
-      <itunes:duration>4:12</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:12</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-03 OpenAIとAWSが企業支援を拡大、Googleは学習拒否の新設定、ほぼ日のお布団バッテリーとトライアル約9％高</title>
@@ -288,8 +297,8 @@
       <pubDate>Thu, 03 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-03</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-03-ja.mp3" length="4147453" type="audio/mpeg" />
-      <itunes:duration>4:19</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:19</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-02 Anthropicが次期モデルを延期、韓国の半導体輸出が過去最高、物理キーボードスマホとトライアル上方修正</title>
@@ -297,8 +306,8 @@
       <pubDate>Wed, 02 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-02</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-02-ja.mp3" length="3856971" type="audio/mpeg" />
-      <itunes:duration>4:01</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:01</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-12-01 NVIDIAの出荷停止、AIの引用元を6割が確認、赤いApple Watchとキオクシア急騰</title>
@@ -306,8 +315,8 @@
       <pubDate>Tue, 01 Dec 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-12-01</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-12-01-ja.mp3" length="4360612" type="audio/mpeg" />
-      <itunes:duration>4:32</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:32</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-30 Character.AIの会話売却に反対、AIの買い物が記録更新、6,980円のスマートウォッチ</title>
@@ -315,8 +324,8 @@
       <pubDate>Mon, 30 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-30</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-30-ja.mp3" length="4558724" type="audio/mpeg" />
-      <itunes:duration>4:45</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:45</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-29 OpenAIがAppleを反訴、MCPに再び脆弱性修正、vivo X500と2億画素カメラ</title>
@@ -324,8 +333,8 @@
       <pubDate>Sun, 29 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-29</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-29-ja.mp3" length="4692889" type="audio/mpeg" />
-      <itunes:duration>4:53</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:53</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-28 SAPにセキュリティ事案、GoogleがエージェントにMCP必須化、Xiaomi 18 Pro発売</title>
@@ -333,8 +342,8 @@
       <pubDate>Sat, 28 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-28</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-28-ja.mp3" length="4297082" type="audio/mpeg" />
-      <itunes:duration>4:28</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:28</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-27 宇宙にAIデータセンター、ClaudeがAPIをRust化、発火を抑えるバッテリー</title>
@@ -342,8 +351,8 @@
       <pubDate>Fri, 27 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-27</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-27-ja.mp3" length="4784004" type="audio/mpeg" />
-      <itunes:duration>4:59</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:59</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-26 AIエージェントがAmazonへ、窓に貼るカメラ、キオクシア急落と医薬品高</title>
@@ -351,8 +360,8 @@
       <pubDate>Thu, 26 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-26</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-26-ja.mp3" length="5052752" type="audio/mpeg" />
-      <itunes:duration>5:16</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>5:16</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-25 Claudeがコードを承認、量子回路を290倍速く、端っこのカメラの折りたたみ</title>
@@ -360,8 +369,8 @@
       <pubDate>Wed, 25 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-25</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-25-ja.mp3" length="4805738" type="audio/mpeg" />
-      <itunes:duration>5:00</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>5:00</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-24 OpenAIがAI開発の上限案、Amazonの大型買収、65万円のウォークマン</title>
@@ -369,8 +378,8 @@
       <pubDate>Tue, 24 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-24</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-24-ja.mp3" length="4444622" type="audio/mpeg" />
-      <itunes:duration>4:38</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:38</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-23 メルカリのAI委託先で情報流出か、TikTokのAI判定、95グラムのXRグラス</title>
@@ -378,8 +387,8 @@
       <pubDate>Mon, 23 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-23</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-23-ja.mp3" length="4275348" type="audio/mpeg" />
-      <itunes:duration>4:27</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:27</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-22 リーマン予想にAIが挑む、DeNAのAI社員、電源いらずのトースター</title>
@@ -387,8 +396,8 @@
       <pubDate>Sun, 22 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-22</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-22-ja.mp3" length="4457996" type="audio/mpeg" />
-      <itunes:duration>4:39</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:39</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-21 ジェミニがマックを操作、スントの新作ウォッチ、日経平均は歴史的下落</title>
@@ -396,8 +405,8 @@
       <pubDate>Sat, 21 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-21</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-21-ja.mp3" length="4100641" type="audio/mpeg" />
-      <itunes:duration>4:16</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:16</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-20 アンソロピック上場、ジェミニ新モデル、冷却ファン付きバッテリー</title>
@@ -405,8 +414,8 @@
       <pubDate>Fri, 20 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-20</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-20-ja.mp3" length="3996151" type="audio/mpeg" />
-      <itunes:duration>4:10</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:10</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-19 Geminiの無料タスク、AIチップ規制強化、通話専用INFOBAR ZERO</title>
@@ -414,8 +423,8 @@
       <pubDate>Thu, 19 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-19</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-19-ja.mp3" length="4010362" type="audio/mpeg" />
-      <itunes:duration>4:11</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:11</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-18 音声AIの大型買収、新モデルGPT-6.2、ニトリのオーディオ参入</title>
@@ -423,8 +432,8 @@
       <pubDate>Wed, 18 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-18</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-18-ja.mp3" length="4404079" type="audio/mpeg" />
-      <itunes:duration>4:35</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:35</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-17 AIの安全テスト、素粒子物理の候補、東京のAI信号機</title>
@@ -432,8 +441,8 @@
       <pubDate>Tue, 17 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-17</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-17-ja.mp3" length="4229791" type="audio/mpeg" />
-      <itunes:duration>4:24</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:24</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-16 推論コンソーシアム、エージェントの財布、耳をふさがないイヤホン</title>
@@ -441,8 +450,8 @@
       <pubDate>Mon, 16 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-16</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-16-ja.mp3" length="4316726" type="audio/mpeg" />
-      <itunes:duration>4:30</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:30</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-15 デビン刷新、カープレイ対応のジェミニ、小さめスマホとロボット戦略</title>
@@ -450,8 +459,8 @@
       <pubDate>Sun, 15 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-15</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-15-ja.mp3" length="4275348" type="audio/mpeg" />
-      <itunes:duration>4:27</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>4:27</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-14 ジェミニの新モデル、スマートグラス予約開始、決算を受けた外食株</title>
@@ -459,8 +468,8 @@
       <pubDate>Sat, 14 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-14</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-14-ja.mp3" length="3370466" type="audio/mpeg" />
-      <itunes:duration>3:31</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>3:31</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-13 遺伝子を読むAI、動くロボット、2週間の新モデル</title>
@@ -468,8 +477,8 @@
       <pubDate>Fri, 13 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-13</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-13-ja.mp3" length="1702391" type="audio/mpeg" />
-      <itunes:duration>1:46</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>1:46</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-12 声のAI三連発、翻訳・制作・職場へ</title>
@@ -477,8 +486,8 @@
       <pubDate>Thu, 12 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-12</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-12-ja.mp3" length="1346290" type="audio/mpeg" />
-      <itunes:duration>1:24</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>1:24</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-11 最上位Claude刷新、TPU新顔、量子とAI</title>
@@ -486,8 +495,8 @@
       <pubDate>Wed, 11 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-11</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-11-ja.mp3" length="1765921" type="audio/mpeg" />
-      <itunes:duration>1:50</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>1:50</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-10 韓国のソブリンAIと、AIの電力争奪戦</title>
@@ -495,8 +504,8 @@
       <pubDate>Tue, 10 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-10</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-10-ja.mp3" length="1885457" type="audio/mpeg" />
-      <itunes:duration>1:58</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>1:58</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-09 守るAI、開かれるモデル、工場のロボット</title>
@@ -504,8 +513,8 @@
       <pubDate>Mon, 09 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-09</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-09-ja.mp3" length="1881278" type="audio/mpeg" />
-      <itunes:duration>1:58</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>1:58</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
     <item>
       <title>2026-11-06 触覚ロボと国内GPU、開かれるAI</title>
@@ -513,8 +522,8 @@
       <pubDate>Fri, 06 Nov 2026 07:00:00 +0900</pubDate>
       <guid isPermaLink="false">yachiyo-radio-2026-11-06</guid>
       <enclosure url="https://taachandayo.github.io/yachiyo-radio/audio/2026-11-06-ja.mp3" length="1903430" type="audio/mpeg" />
-      <itunes:duration>1:59</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
+      <ns1:duration>1:59</ns1:duration>
+      <ns1:explicit>false</ns1:explicit>
     </item>
   </channel>
 </rss>
