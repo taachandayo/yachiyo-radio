@@ -6,12 +6,21 @@
     <atom:link href="https://taachandayo.github.io/yachiyo-radio/sleep/feed.xml" rel="self" type="application/rss+xml"/>
     <description>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:16:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:19:26 +0000</lastBuildDate>
     <itunes:author>たーちゃんのおやすみらじお</itunes:author>
     <itunes:summary>タアチャンノオヤスミラジオ。お休み前に、クスッと笑える世界の小ネタを三本だけ、ゆっくりお届けする番組です。</itunes:summary>
     <itunes:image href="https://taachandayo.github.io/yachiyo-radio/sleep/cover.jpg"/>
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>2027-01-02 シンギングボウル836人、粘土モザイク54.565平方メートル、母子写真258人</title>
+      <description>香港で836人がシンギングボウルを一緒に鳴らしてギネス認定／香港で54.565平方メートルのモデリングクレイ・モザイクがギネス認定／イギリス・ダービーで母子写真撮影に258人が参加してギネス認定</description>
+      <pubDate>Sat, 02 Jan 2027 20:00:00 +0900</pubDate>
+      <guid isPermaLink="false">oyasumi-radio-2027-01-02</guid>
+      <enclosure url="https://taachandayo.github.io/yachiyo-radio/sleep/audio/2027-01-02-ja.mp3" length="2584845" type="audio/mpeg"/>
+      <itunes:duration>4:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2027-01-01 花火1500キロ、卒業ガウン5360人、ひげにヤドリギ3.16キロ</title>
       <description>ラスアルハイマが2027年の年明けに重さ1,500キロの打ち上げ花火の玉でギネス認定、直径600メートルを超える光の球に／インド・コジコードで卒業ガウンを着た5,360人が集まりギネス認定／アメリカのジョエル・ストラッサーさんが長いひげにヤドリギ3.16キロを入れてギネス認定</description>
